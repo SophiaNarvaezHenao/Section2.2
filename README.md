@@ -1,3 +1,27 @@
+FlowChart
+
+
+<img width="794" height="1251" alt="GameStore" src="https://github.com/user-attachments/assets/5cea157d-9e70-4c8d-95d8-fb001c9b41ee" />
+
+
+
+
+
+
+Class Diagram
+
+
+
+
+<img width="602" height="332" alt="GameClases" src="https://github.com/user-attachments/assets/809ff60f-a8e5-4569-861a-4d92da0436e1" />
+
+
+
+
+
+
+
+
 Pseudocode
 
 
